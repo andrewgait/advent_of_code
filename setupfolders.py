@@ -1,14 +1,20 @@
 import os
 
 begin = 1
+year = 2026
+total_days = 12
 
-for i in range(begin,26):
+year_dir = "adventofcode"+str(year)
+os.mkdir(year_dir)
+os.chdir(year_dir)
+
+for i in range(begin,total_days):
     print(i)
     basename = 'advent'+str(i)
     if not os.path.isdir(basename):
         os.mkdir(basename)
     output = open(basename+'/'+basename+".py", "w")
-    output.write('# Advent of code 2024, day '+str(i)+'\n')
+    output.write('# Advent of code 2025, day '+str(i)+'\n')
     output.write('\n')
     output.write('# open file\n')
     output.write('input = open("advent'+str(i)+'_input.txt", "r")\n')
